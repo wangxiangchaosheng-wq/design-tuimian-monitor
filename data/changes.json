@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04 22:17",
+  "generated_at": "2026-12-05 07:37",
   "changes": [
     {
       "type": "updated",
@@ -36,6 +36,14 @@
     {
       "type": "updated",
       "tier": "985",
+      "school": "上海交通大学",
+      "unit": "设计学院",
+      "title": "世界",
+      "url": "https://designschool.sjtu.edu.cn/"
+    },
+    {
+      "type": "updated",
+      "tier": "985",
       "school": "东南大学",
       "unit": "艺术学院",
       "title": "【研究生】东南大学艺术学院2027年接收推荐免试研究生报名通知",
@@ -44,26 +52,10 @@
     {
       "type": "updated",
       "tier": "985",
-      "school": "华南理工大学",
-      "unit": "建筑学院",
-      "title": "建筑学院",
-      "url": "https://www2.scut.edu.cn/architecture/"
-    },
-    {
-      "type": "updated",
-      "tier": "985",
       "school": "四川大学",
       "unit": "建筑与环境学院",
       "title": "四川大学建筑与环境学院—官网",
       "url": "https://acem.scu.edu.cn/"
-    },
-    {
-      "type": "updated",
-      "tier": "985",
-      "school": "西北农林科技大学",
-      "unit": "风景园林艺术学院",
-      "title": "西北农林科技大学风景园林艺术学院",
-      "url": "https://ylxy.nwafu.edu.cn/"
     }
   ]
 }
