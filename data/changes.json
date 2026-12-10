@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10 11:25",
+  "generated_at": "2026-12-11 04:03",
   "changes": [
     {
       "type": "updated",
@@ -8,14 +8,6 @@
       "unit": "深圳国际研究生院",
       "title": "清华大学深圳国际研究生院2027年接收优秀应届本科毕业生免试攻读研究生报名通知",
       "url": "https://www.sigs.tsinghua.edu.cn/2026/0630/c7769a291820/page.htm"
-    },
-    {
-      "type": "updated",
-      "tier": "985",
-      "school": "北京理工大学",
-      "unit": "设计与艺术学院",
-      "title": "北京理工大学设计与艺术学院",
-      "url": "https://design.bit.edu.cn/"
     },
     {
       "type": "updated",
@@ -38,8 +30,8 @@
       "tier": "985",
       "school": "哈尔滨工业大学",
       "unit": "建筑与设计学院",
-      "title": "研招办",
-      "url": "https://yzb.hit.edu.cn/"
+      "title": "哈尔滨工业大学|建筑与设计学院",
+      "url": "https://arch.hit.edu.cn/"
     },
     {
       "type": "updated",
@@ -68,18 +60,26 @@
     {
       "type": "updated",
       "tier": "985",
+      "school": "厦门大学",
+      "unit": "建筑与土木工程学院",
+      "title": "厦门大学建筑与土木工程学院",
+      "url": "https://archt.xmu.edu.cn/"
+    },
+    {
+      "type": "updated",
+      "tier": "985",
       "school": "武汉大学",
       "unit": "城市设计学院",
       "title": "武汉大学城市设计学院",
       "url": "https://sud.whu.edu.cn/"
     },
     {
-      "type": "updated",
+      "type": "new",
       "tier": "985",
       "school": "四川大学",
       "unit": "建筑与环境学院",
-      "title": "四川大学建筑与环境学院—官网",
-      "url": "https://acem.scu.edu.cn/"
+      "title": "四川大学2027年国家重大水电工程专项博士研究生招生简章_四川大学研究生招生信息网",
+      "url": "https://yz.scu.edu.cn/zsxx/Details/d14e3b23-6cd4-4086-91cf-95ed483283c4"
     },
     {
       "type": "updated",
@@ -88,14 +88,6 @@
       "unit": "艺术学院",
       "title": "2027年暨南大学接收推免生情况及统考指标一览表",
       "url": "https://yz.jnu.edu.cn/2026/1021/c33059a865060/page.htm"
-    },
-    {
-      "type": "updated",
-      "tier": "211",
-      "school": "福州大学",
-      "unit": "厦门工艺美术学院",
-      "title": "福州大学厦门工艺美术学院",
-      "url": "https://art.fzu.edu.cn/"
     }
   ]
 }
