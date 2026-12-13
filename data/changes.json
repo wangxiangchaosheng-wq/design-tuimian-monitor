@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13 08:29",
+  "generated_at": "2026-12-13 21:52",
   "changes": [
     {
       "type": "updated",
@@ -22,24 +22,8 @@
       "tier": "985",
       "school": "天津大学",
       "unit": "建筑学院",
-      "title": "建筑学院2027年接收优秀应届本科毕业生免试攻读研究生（含直博生）实施细则-天津大学建筑学院",
-      "url": "https://arch.tju.edu.cn/info/1218/7631.htm"
-    },
-    {
-      "type": "new",
-      "tier": "985",
-      "school": "天津大学",
-      "unit": "建筑学院",
-      "title": "建筑学院2027级硕士研究生入学考试部分初试科目考试大纲公布-天津大学建筑学院",
-      "url": "https://arch.tju.edu.cn/info/1218/7621.htm"
-    },
-    {
-      "type": "new",
-      "tier": "985",
-      "school": "天津大学",
-      "unit": "建筑学院",
-      "title": "【导师团招生】天津大学建筑学院2027级推荐免试研究生导师团招生开始啦-天津大学建筑学院",
-      "url": "https://arch.tju.edu.cn/info/1218/7521.htm"
+      "title": "天津大学研究生招生网",
+      "url": "https://yzb.tju.edu.cn/xwzx/zxxx/202609/t20260914_324699.htm"
     },
     {
       "type": "updated",
@@ -60,14 +44,6 @@
     {
       "type": "updated",
       "tier": "985",
-      "school": "上海交通大学",
-      "unit": "设计学院",
-      "title": "世界",
-      "url": "https://designschool.sjtu.edu.cn/"
-    },
-    {
-      "type": "updated",
-      "tier": "985",
       "school": "东南大学",
       "unit": "艺术学院",
       "title": "【研究生】东南大学艺术学院2027年接收推荐免试研究生报名通知",
@@ -84,10 +60,10 @@
     {
       "type": "updated",
       "tier": "211",
-      "school": "暨南大学",
-      "unit": "艺术学院",
-      "title": "2027年暨南大学接收推免生情况及统考指标一览表",
-      "url": "https://yz.jnu.edu.cn/2026/1021/c33059a865060/page.htm"
+      "school": "北京林业大学",
+      "unit": "园林学院",
+      "title": "",
+      "url": "https://sola.bjfu.edu.cn/"
     }
   ]
 }
