@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15 13:32",
+  "generated_at": "2026-12-16 12:10",
   "changes": [
     {
       "type": "updated",
@@ -8,6 +8,22 @@
       "unit": "深圳国际研究生院",
       "title": "清华大学深圳国际研究生院2027年接收优秀应届本科毕业生免试攻读研究生报名通知",
       "url": "https://www.sigs.tsinghua.edu.cn/2026/0630/c7769a291820/page.htm"
+    },
+    {
+      "type": "new",
+      "tier": "985",
+      "school": "北京理工大学",
+      "unit": "设计与艺术学院",
+      "title": "北京理工大学设计与艺术学院",
+      "url": "https://design.bit.edu.cn/"
+    },
+    {
+      "type": "new",
+      "tier": "985",
+      "school": "北京理工大学",
+      "unit": "设计与艺术学院",
+      "title": "北京理工大学设计与艺术学院",
+      "url": "https://design.bit.edu.cn/zs/zsxx/c0015f5633474c8db58c37f33d9cbc3c.htm"
     },
     {
       "type": "updated",
@@ -28,10 +44,18 @@
     {
       "type": "updated",
       "tier": "985",
+      "school": "大连理工大学",
+      "unit": "建筑与艺术学院",
+      "title": "建筑艺术学院",
+      "url": "https://aaschool.dlut.edu.cn/"
+    },
+    {
+      "type": "updated",
+      "tier": "985",
       "school": "哈尔滨工业大学",
       "unit": "建筑与设计学院",
-      "title": "研招办",
-      "url": "https://yzb.hit.edu.cn/2026/1211/c22276a409221/page.htm"
+      "title": "哈尔滨工业大学|建筑与设计学院",
+      "url": "https://arch.hit.edu.cn/"
     },
     {
       "type": "updated",
@@ -60,6 +84,46 @@
     {
       "type": "updated",
       "tier": "985",
+      "school": "厦门大学",
+      "unit": "建筑与土木工程学院",
+      "title": "厦门大学建筑与土木工程学院",
+      "url": "https://archt.xmu.edu.cn/"
+    },
+    {
+      "type": "updated",
+      "tier": "985",
+      "school": "武汉大学",
+      "unit": "城市设计学院",
+      "title": "武汉大学城市设计学院",
+      "url": "https://sud.whu.edu.cn/"
+    },
+    {
+      "type": "updated",
+      "tier": "985",
+      "school": "华中科技大学",
+      "unit": "建筑与城市规划学院",
+      "title": "建筑与城市规划学院",
+      "url": "https://aup.hust.edu.cn/"
+    },
+    {
+      "type": "new",
+      "tier": "985",
+      "school": "湖南大学",
+      "unit": "设计艺术学院",
+      "title": "公告",
+      "url": "https://design.hnu.edu.cn/info/1031/9430.htm"
+    },
+    {
+      "type": "updated",
+      "tier": "985",
+      "school": "华南理工大学",
+      "unit": "建筑学院",
+      "title": "建筑学院",
+      "url": "https://www2.scut.edu.cn/architecture/"
+    },
+    {
+      "type": "updated",
+      "tier": "985",
       "school": "四川大学",
       "unit": "建筑与环境学院",
       "title": "四川大学2027年国家重大水电工程专项博士研究生招生简章_四川大学研究生招生信息网",
@@ -68,50 +132,26 @@
     {
       "type": "updated",
       "tier": "985",
-      "school": "西安交通大学",
-      "unit": "人居环境与建筑工程学院",
-      "title": "人居环境与建筑工程学院",
-      "url": "https://hsce.xjtu.edu.cn/"
+      "school": "四川大学",
+      "unit": "建筑与环境学院",
+      "title": "四川大学建筑与环境学院—官网",
+      "url": "https://acem.scu.edu.cn/"
+    },
+    {
+      "type": "new",
+      "tier": "985",
+      "school": "西北工业大学",
+      "unit": "机电学院工业设计",
+      "title": "西北工业大学机电学院",
+      "url": "https://jidian.nwpu.edu.cn/"
     },
     {
       "type": "updated",
       "tier": "211",
-      "school": "江南大学",
-      "unit": "设计学院",
-      "title": "江南大学2027年硕士研究生入学考试设计类自命题科目考前说明-江南大学研究生招生信息网",
-      "url": "https://yz.jiangnan.edu.cn/info/1029/3912.htm"
-    },
-    {
-      "type": "updated",
-      "tier": "211",
-      "school": "江南大学",
-      "unit": "设计学院",
-      "title": "设计学院2027年博士招生通知（第一批）-江南大学设计学院",
-      "url": "https://sodcn.jiangnan.edu.cn/info/1074/7739.htm"
-    },
-    {
-      "type": "updated",
-      "tier": "211",
-      "school": "江南大学",
-      "unit": "设计学院",
-      "title": "设计学院2027年学术学位博士研究生选拔办法-江南大学设计学院",
-      "url": "https://sodcn.jiangnan.edu.cn/info/1074/7740.htm"
-    },
-    {
-      "type": "updated",
-      "tier": "211",
-      "school": "江南大学",
-      "unit": "设计学院",
-      "title": "江南大学设计学院2027年博士研究生招生专业目录（第一批） -江南大学设计学院",
-      "url": "https://sodcn.jiangnan.edu.cn/info/1074/7741.htm"
-    },
-    {
-      "type": "updated",
-      "tier": "211",
-      "school": "江南大学",
-      "unit": "设计学院",
-      "title": "江南大学国家卓越工程师学院2027年 接收推荐免试研究生工作（卓工专项）-江南大学设计学院",
-      "url": "https://sodcn.jiangnan.edu.cn/info/1074/7677.htm"
+      "school": "北京林业大学",
+      "unit": "园林学院",
+      "title": "",
+      "url": "https://sola.bjfu.edu.cn/"
     },
     {
       "type": "updated",
