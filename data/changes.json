@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17 07:25",
+  "generated_at": "2026-12-17 14:16",
   "changes": [
     {
       "type": "updated",
@@ -12,18 +12,10 @@
     {
       "type": "new",
       "tier": "985",
-      "school": "北京理工大学",
-      "unit": "设计与艺术学院",
-      "title": "北京理工大学设计与艺术学院",
-      "url": "https://design.bit.edu.cn/"
-    },
-    {
-      "type": "new",
-      "tier": "985",
-      "school": "北京理工大学",
-      "unit": "设计与艺术学院",
-      "title": "北京理工大学设计与艺术学院",
-      "url": "https://design.bit.edu.cn/zs/zsxx/c0015f5633474c8db58c37f33d9cbc3c.htm"
+      "school": "北京大学",
+      "unit": "建筑与景观设计学院",
+      "title": "北京大学 2027 年接收推荐免试研究生办法（校本部） \n按照教育部研究生招生工作的有关规定，北京大学通过推荐免\n试方式接收全国优秀应届本科毕业生攻读硕士、博士学位。在推免接\n收工作中，北京大学落实立德树人根本任务，坚持公平、公正、公开\n原则，坚持德智体美劳全面衡量，注重考核学生创新能力、实践能力\n和专业能力，综合评价、择优选拔。 \n \n一、申请人基本条件 ",
+      "url": "https://admission.pku.edu.cn/docs/20260831123041610549.pdf"
     },
     {
       "type": "updated",
@@ -42,36 +34,12 @@
       "url": "https://arch.tju.edu.cn/info/1218/7491.htm"
     },
     {
-      "type": "new",
-      "tier": "985",
-      "school": "大连理工大学",
-      "unit": "建筑与艺术学院",
-      "title": "建筑艺术学院",
-      "url": "https://aaschool.dlut.edu.cn/"
-    },
-    {
-      "type": "new",
-      "tier": "985",
-      "school": "大连理工大学",
-      "unit": "建筑与艺术学院",
-      "title": "建筑与艺术学院2027年秋季批次申请考核制博士研究生复试录取工作办法",
-      "url": "https://aaschool.dlut.edu.cn/info/1029/10469.htm"
-    },
-    {
       "type": "updated",
       "tier": "985",
       "school": "上海交通大学",
       "unit": "设计学院",
       "title": "上海交通大学2027年硕士研考自命题科目重要提示 - 上海交通大学研究生招生网",
       "url": "https://yzb.sjtu.edu.cn/post/3860"
-    },
-    {
-      "type": "updated",
-      "tier": "985",
-      "school": "上海交通大学",
-      "unit": "设计学院",
-      "title": "世界",
-      "url": "https://designschool.sjtu.edu.cn/"
     },
     {
       "type": "updated",
@@ -84,10 +52,42 @@
     {
       "type": "updated",
       "tier": "985",
+      "school": "厦门大学",
+      "unit": "建筑与土木工程学院",
+      "title": "厦门大学建筑与土木工程学院",
+      "url": "https://archt.xmu.edu.cn/"
+    },
+    {
+      "type": "updated",
+      "tier": "985",
+      "school": "华中科技大学",
+      "unit": "建筑与城市规划学院",
+      "title": "建筑与城市规划学院",
+      "url": "https://aup.hust.edu.cn/"
+    },
+    {
+      "type": "updated",
+      "tier": "985",
       "school": "四川大学",
       "unit": "建筑与环境学院",
       "title": "四川大学2027年国家重大水电工程专项博士研究生招生简章_四川大学研究生招生信息网",
       "url": "https://yz.scu.edu.cn/zsxx/Details/d14e3b23-6cd4-4086-91cf-95ed483283c4"
+    },
+    {
+      "type": "new",
+      "tier": "985",
+      "school": "西北工业大学",
+      "unit": "机电学院工业设计",
+      "title": "西北工业大学机电学院",
+      "url": "https://jidian.nwpu.edu.cn/"
+    },
+    {
+      "type": "updated",
+      "tier": "211",
+      "school": "福州大学",
+      "unit": "厦门工艺美术学院",
+      "title": "福州大学厦门工艺美术学院",
+      "url": "https://art.fzu.edu.cn/"
     }
   ]
 }
