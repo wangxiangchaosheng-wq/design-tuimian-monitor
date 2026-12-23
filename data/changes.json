@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23 19:51",
+  "generated_at": "2026-12-24 03:23",
   "changes": [
     {
       "type": "updated",
@@ -12,10 +12,18 @@
     {
       "type": "new",
       "tier": "985",
-      "school": "北京大学",
-      "unit": "建筑与景观设计学院",
-      "title": "1 / 16 \n \n北京大学 2027 年硕士研究生招生简章（校本部） \n北京大学是一所拥有哲学、经济学、法学、教育学、文学、历史\n学、理学、工学、医学、管理学、艺术学、交叉学科等学科门类的综\n合性研究型大学。我校采用推荐免试和全国统一考试两种选拔方式招\n收全日制攻读硕士学位研究生，采用全国统一考试方式招收非全日制\n攻读硕士学位研究生。全日制和非全日制研究生",
-      "url": "https://admission.pku.edu.cn/docs/20261008162609970607.pdf"
+      "school": "北京理工大学",
+      "unit": "设计与艺术学院",
+      "title": "北京理工大学设计与艺术学院",
+      "url": "https://design.bit.edu.cn/"
+    },
+    {
+      "type": "new",
+      "tier": "985",
+      "school": "北京理工大学",
+      "unit": "设计与艺术学院",
+      "title": "北京理工大学设计与艺术学院",
+      "url": "https://design.bit.edu.cn/zs/zsxx/c0015f5633474c8db58c37f33d9cbc3c.htm"
     },
     {
       "type": "updated",
@@ -36,18 +44,18 @@
     {
       "type": "updated",
       "tier": "985",
-      "school": "哈尔滨工业大学",
-      "unit": "建筑与设计学院",
-      "title": "哈尔滨工业大学|建筑与设计学院",
-      "url": "https://arch.hit.edu.cn/"
+      "school": "上海交通大学",
+      "unit": "设计学院",
+      "title": "上海交通大学2027年硕士研考自命题科目重要提示 - 上海交通大学研究生招生网",
+      "url": "https://yzb.sjtu.edu.cn/post/3860"
     },
     {
       "type": "updated",
       "tier": "985",
       "school": "上海交通大学",
       "unit": "设计学院",
-      "title": "上海交通大学2027年硕士研考自命题科目重要提示 - 上海交通大学研究生招生网",
-      "url": "https://yzb.sjtu.edu.cn/post/3860"
+      "title": "世界",
+      "url": "https://designschool.sjtu.edu.cn/"
     },
     {
       "type": "updated",
@@ -60,58 +68,10 @@
     {
       "type": "updated",
       "tier": "985",
-      "school": "武汉大学",
-      "unit": "城市设计学院",
-      "title": "武汉大学城市设计学院",
-      "url": "https://sud.whu.edu.cn/"
-    },
-    {
-      "type": "new",
-      "tier": "985",
-      "school": "武汉大学",
-      "unit": "城市设计学院",
-      "title": "2027年上半年城市设计学院博士预答辩分组安排(建筑学）",
-      "url": "https://sud.whu.edu.cn/info/1511/52961.htm"
-    },
-    {
-      "type": "updated",
-      "tier": "985",
-      "school": "武汉大学",
-      "unit": "城市设计学院",
-      "title": "2027年上半年城市设计学院博士预答辩分组安排",
-      "url": "https://sud.whu.edu.cn/info/1511/52941.htm"
-    },
-    {
-      "type": "updated",
-      "tier": "985",
       "school": "四川大学",
       "unit": "建筑与环境学院",
       "title": "四川大学2027年国家重大水电工程专项博士研究生招生简章_四川大学研究生招生信息网",
       "url": "https://yz.scu.edu.cn/zsxx/Details/d14e3b23-6cd4-4086-91cf-95ed483283c4"
-    },
-    {
-      "type": "updated",
-      "tier": "985",
-      "school": "西安交通大学",
-      "unit": "人居环境与建筑工程学院",
-      "title": "人居环境与建筑工程学院",
-      "url": "https://hsce.xjtu.edu.cn/"
-    },
-    {
-      "type": "new",
-      "tier": "211",
-      "school": "北京工业大学",
-      "unit": "艺术设计学院",
-      "title": "北京工业大学艺术设计学院",
-      "url": "https://bjiad.bjut.edu.cn/"
-    },
-    {
-      "type": "updated",
-      "tier": "211",
-      "school": "福州大学",
-      "unit": "厦门工艺美术学院",
-      "title": "福州大学厦门工艺美术学院",
-      "url": "https://art.fzu.edu.cn/"
     }
   ]
 }
