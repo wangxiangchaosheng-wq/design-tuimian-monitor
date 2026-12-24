@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24 19:51",
+  "generated_at": "2026-12-25 03:07",
   "changes": [
     {
       "type": "updated",
@@ -8,6 +8,22 @@
       "unit": "深圳国际研究生院",
       "title": "清华大学深圳国际研究生院2027年接收优秀应届本科毕业生免试攻读研究生报名通知",
       "url": "https://www.sigs.tsinghua.edu.cn/2026/0630/c7769a291820/page.htm"
+    },
+    {
+      "type": "new",
+      "tier": "985",
+      "school": "北京理工大学",
+      "unit": "设计与艺术学院",
+      "title": "北京理工大学设计与艺术学院",
+      "url": "https://design.bit.edu.cn/"
+    },
+    {
+      "type": "new",
+      "tier": "985",
+      "school": "北京理工大学",
+      "unit": "设计与艺术学院",
+      "title": "北京理工大学设计与艺术学院",
+      "url": "https://design.bit.edu.cn/zs/zsxx/c0015f5633474c8db58c37f33d9cbc3c.htm"
     },
     {
       "type": "updated",
@@ -28,26 +44,18 @@
     {
       "type": "updated",
       "tier": "985",
-      "school": "大连理工大学",
-      "unit": "建筑与艺术学院",
-      "title": "建筑艺术学院",
-      "url": "https://aaschool.dlut.edu.cn/"
-    },
-    {
-      "type": "new",
-      "tier": "985",
-      "school": "大连理工大学",
-      "unit": "建筑与艺术学院",
-      "title": "关于开展建筑与艺术学院2027届研究生优秀毕业生评选工作的通知",
-      "url": "https://aaschool.dlut.edu.cn/info/1029/10569.htm"
+      "school": "上海交通大学",
+      "unit": "设计学院",
+      "title": "上海交通大学2027年硕士研考自命题科目重要提示 - 上海交通大学研究生招生网",
+      "url": "https://yzb.sjtu.edu.cn/post/3860"
     },
     {
       "type": "updated",
       "tier": "985",
       "school": "上海交通大学",
       "unit": "设计学院",
-      "title": "上海交通大学2027年硕士研考自命题科目重要提示 - 上海交通大学研究生招生网",
-      "url": "https://yzb.sjtu.edu.cn/post/3860"
+      "title": "世界",
+      "url": "https://designschool.sjtu.edu.cn/"
     },
     {
       "type": "updated",
@@ -60,58 +68,10 @@
     {
       "type": "updated",
       "tier": "985",
-      "school": "华中科技大学",
-      "unit": "建筑与城市规划学院",
-      "title": "建筑与城市规划学院",
-      "url": "https://aup.hust.edu.cn/"
-    },
-    {
-      "type": "updated",
-      "tier": "985",
       "school": "四川大学",
       "unit": "建筑与环境学院",
       "title": "四川大学2027年国家重大水电工程专项博士研究生招生简章_四川大学研究生招生信息网",
       "url": "https://yz.scu.edu.cn/zsxx/Details/d14e3b23-6cd4-4086-91cf-95ed483283c4"
-    },
-    {
-      "type": "updated",
-      "tier": "985",
-      "school": "四川大学",
-      "unit": "建筑与环境学院",
-      "title": "四川大学建筑与环境学院—官网",
-      "url": "https://acem.scu.edu.cn/"
-    },
-    {
-      "type": "updated",
-      "tier": "985",
-      "school": "西安交通大学",
-      "unit": "人居环境与建筑工程学院",
-      "title": "人居环境与建筑工程学院",
-      "url": "https://hsce.xjtu.edu.cn/"
-    },
-    {
-      "type": "updated",
-      "tier": "985",
-      "school": "西北工业大学",
-      "unit": "机电学院工业设计",
-      "title": "西北工业大学机电学院",
-      "url": "https://jidian.nwpu.edu.cn/"
-    },
-    {
-      "type": "new",
-      "tier": "211",
-      "school": "北京林业大学",
-      "unit": "园林学院",
-      "title": "",
-      "url": "https://sola.bjfu.edu.cn/cn/information/notice/03dc2b16304d41249d08b1c4e70892a5.html"
-    },
-    {
-      "type": "updated",
-      "tier": "211",
-      "school": "苏州大学",
-      "unit": "金螳螂建筑学院",
-      "title": "学院新闻",
-      "url": "https://arch.suda.edu.cn/"
     }
   ]
 }
