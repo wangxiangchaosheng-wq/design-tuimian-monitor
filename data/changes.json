@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26 14:16",
+  "generated_at": "2026-12-26 23:18",
   "changes": [
     {
       "type": "updated",
@@ -40,6 +40,22 @@
       "unit": "艺术学院",
       "title": "【研究生】东南大学艺术学院2027年接收推荐免试研究生报名通知",
       "url": "https://arts.seu.edu.cn/2026/0710/c17236a576463/page.htm"
+    },
+    {
+      "type": "new",
+      "tier": "985",
+      "school": "四川大学",
+      "unit": "艺术学院",
+      "title": "硕士接收推免生专业目录_四川大学研究生招生信息网",
+      "url": "https://yz.scu.edu.cn/sszyml/tmsml"
+    },
+    {
+      "type": "new",
+      "tier": "985",
+      "school": "四川大学",
+      "unit": "建筑与环境学院",
+      "title": "四川大学2027年国家重大水电工程专项博士研究生招生简章_四川大学研究生招生信息网",
+      "url": "https://yz.scu.edu.cn/zsxx/Details/d14e3b23-6cd4-4086-91cf-95ed483283c4"
     }
   ]
 }
