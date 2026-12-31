@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31 06:27",
+  "generated_at": "2026-12-31 14:42",
   "changes": [
     {
       "type": "updated",
@@ -16,6 +16,46 @@
       "unit": "艺术与传媒学院",
       "title": "北京师范大学研究生招生网",
       "url": "https://yz.bnu.edu.cn/detail/77329e2e-0733-4b15-b085-104a7e5f5028"
+    },
+    {
+      "type": "new",
+      "tier": "985",
+      "school": "天津大学",
+      "unit": "建筑学院",
+      "title": "博士招生",
+      "url": "https://yzb.tju.edu.cn/info/1183/2806.htm"
+    },
+    {
+      "type": "new",
+      "tier": "985",
+      "school": "天津大学",
+      "unit": "建筑学院",
+      "title": "博士招生",
+      "url": "https://yzb.tju.edu.cn/info/1183/2726.htm"
+    },
+    {
+      "type": "new",
+      "tier": "985",
+      "school": "天津大学",
+      "unit": "建筑学院",
+      "title": "博士招生",
+      "url": "https://yzb.tju.edu.cn/info/1183/2836.htm"
+    },
+    {
+      "type": "new",
+      "tier": "985",
+      "school": "天津大学",
+      "unit": "建筑学院",
+      "title": "专项招生",
+      "url": "https://yzb.tju.edu.cn/info/1624/1876.htm"
+    },
+    {
+      "type": "new",
+      "tier": "985",
+      "school": "天津大学",
+      "unit": "建筑学院",
+      "title": "专项招生",
+      "url": "https://yzb.tju.edu.cn/info/1624/1856.htm"
     },
     {
       "type": "updated",
@@ -44,10 +84,42 @@
     {
       "type": "updated",
       "tier": "985",
+      "school": "武汉大学",
+      "unit": "城市设计学院",
+      "title": "武汉大学城市设计学院",
+      "url": "https://sud.whu.edu.cn/"
+    },
+    {
+      "type": "updated",
+      "tier": "985",
+      "school": "湖南大学",
+      "unit": "设计艺术学院",
+      "title": "湖南大学建筑与规划学院",
+      "url": "https://arch.hnu.edu.cn/"
+    },
+    {
+      "type": "updated",
+      "tier": "985",
+      "school": "湖南大学",
+      "unit": "设计艺术学院",
+      "title": "建筑与规划学院2027年博士研究生招生选拔办法-湖南大学建筑与规划学院",
+      "url": "https://arch.hnu.edu.cn/info/1118/5944.htm"
+    },
+    {
+      "type": "updated",
+      "tier": "985",
       "school": "四川大学",
       "unit": "建筑与环境学院",
       "title": "四川大学2027年国家重大水电工程专项博士研究生招生简章_四川大学研究生招生信息网",
       "url": "https://yz.scu.edu.cn/zsxx/Details/d14e3b23-6cd4-4086-91cf-95ed483283c4"
+    },
+    {
+      "type": "updated",
+      "tier": "211",
+      "school": "福州大学",
+      "unit": "厦门工艺美术学院",
+      "title": "福州大学厦门工艺美术学院",
+      "url": "https://art.fzu.edu.cn/"
     }
   ]
 }
