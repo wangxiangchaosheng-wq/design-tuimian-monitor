@@ -1,14 +1,6 @@
 {
-  "generated_at": "2027-01-01 00:47",
+  "generated_at": "2027-01-01 09:46",
   "changes": [
-    {
-      "type": "updated",
-      "tier": "985",
-      "school": "清华大学",
-      "unit": "深圳国际研究生院",
-      "title": "清华大学深圳国际研究生院2027年招收国际研究生招生说明",
-      "url": "https://www.sigs.tsinghua.edu.cn/2026/0918/c7769a293366/page.htm"
-    },
     {
       "type": "updated",
       "tier": "985",
@@ -36,22 +28,6 @@
     {
       "type": "updated",
       "tier": "985",
-      "school": "大连理工大学",
-      "unit": "建筑与艺术学院",
-      "title": "建筑艺术学院",
-      "url": "https://aaschool.dlut.edu.cn/"
-    },
-    {
-      "type": "new",
-      "tier": "985",
-      "school": "大连理工大学",
-      "unit": "建筑与艺术学院",
-      "title": "三阳启瑞 共赴新程——建筑与艺术学院举办2027年新春联欢会",
-      "url": "https://aaschool.dlut.edu.cn/info/1028/10619.htm"
-    },
-    {
-      "type": "updated",
-      "tier": "985",
       "school": "上海交通大学",
       "unit": "设计学院",
       "title": "上海交通大学2027年硕士研考自命题科目重要提示 - 上海交通大学研究生招生网",
@@ -60,34 +36,10 @@
     {
       "type": "updated",
       "tier": "985",
-      "school": "上海交通大学",
-      "unit": "设计学院",
-      "title": "世界",
-      "url": "https://designschool.sjtu.edu.cn/"
-    },
-    {
-      "type": "updated",
-      "tier": "985",
       "school": "东南大学",
       "unit": "艺术学院",
       "title": "【研究生】东南大学艺术学院2027年接收推荐免试研究生报名通知",
       "url": "https://arts.seu.edu.cn/2026/0710/c17236a576463/page.htm"
-    },
-    {
-      "type": "updated",
-      "tier": "985",
-      "school": "中南大学",
-      "unit": "建筑与艺术学院",
-      "title": "建筑与艺术学院门户网站",
-      "url": "https://art.csu.edu.cn/"
-    },
-    {
-      "type": "updated",
-      "tier": "985",
-      "school": "四川大学",
-      "unit": "艺术学院",
-      "title": "硕士接收推免生专业目录_四川大学研究生招生信息网",
-      "url": "https://yz.scu.edu.cn/sszyml/tmsml"
     },
     {
       "type": "updated",
@@ -106,20 +58,36 @@
       "url": "https://acem.scu.edu.cn/"
     },
     {
-      "type": "updated",
-      "tier": "985",
-      "school": "西安交通大学",
-      "unit": "人居环境与建筑工程学院",
-      "title": "人居环境与建筑工程学院",
-      "url": "https://hsce.xjtu.edu.cn/"
+      "type": "new",
+      "tier": "211",
+      "school": "北京工业大学",
+      "unit": "艺术设计学院",
+      "title": "北京工业大学2027年硕士研究生招生章程-北京工业大学研究生招生网",
+      "url": "https://yanzhao.bjut.edu.cn/info/1707/18191.htm"
     },
     {
       "type": "new",
       "tier": "211",
-      "school": "北京林业大学",
-      "unit": "园林学院",
-      "title": "",
-      "url": "https://sola.bjfu.edu.cn/"
+      "school": "北京工业大学",
+      "unit": "艺术设计学院",
+      "title": "北京工业大学2027年全日制硕士研究生招生学科专业目录-北京工业大学研究生招生网",
+      "url": "https://yanzhao.bjut.edu.cn/info/1708/18193.htm"
+    },
+    {
+      "type": "new",
+      "tier": "211",
+      "school": "北京工业大学",
+      "unit": "建筑与城市规划学院",
+      "title": "北京工业大学2027年非全日制硕士研究生招生专业目录-北京工业大学研究生招生网",
+      "url": "https://yanzhao.bjut.edu.cn/info/1708/18195.htm"
+    },
+    {
+      "type": "new",
+      "tier": "211",
+      "school": "北京工业大学",
+      "unit": "艺术设计学院",
+      "title": "北京工业大学艺术设计学院",
+      "url": "https://bjiad.bjut.edu.cn/"
     }
   ]
 }
